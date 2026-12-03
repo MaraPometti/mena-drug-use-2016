@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Drug use and the Human Development Index | 2016</title>
+
+	<!-- your CSS stylesheet -->
+  <style>
+/*! normalize.css v4.1.1 | MIT License | github.com/necolas/normalize.css */
+
+/**
+ * 1. Change the default font family in all browsers (opinionated).
+ * 2. Prevent adjustments of font size after orientation changes in IE and iOS.
+ */
+
+html {
+  font-family: sans-serif; /* 1 */
+  -ms-text-size-adjust: 100%; /* 2 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/**
+ * Remove the margin in all browsers (opinionated).
+ */
+
+body {
+  margin: 0;
+}
+
+/* HTML5 display definitions
+   ========================================================================== */
+
+/**
+ * Add the correct display in IE 9-.
+ * 1. Add the correct display in Edge, IE, and Firefox.
+ * 2. Add the correct display in IE.
+ */
+
+article,
+aside,
+details, /* 1 */
+figcaption,
+figure,
+footer,
+header,
+main, /* 2 */
+menu,
+nav,
+section,
+summary { /* 1 */
+  display: block;
+}
+
+/**
+ * Add the correct display in IE 9-.
+ */
+
+audio,
+canvas,
+progress,
+video {
+  display: inline-block;
+}
+
+/**
+ * Add the correct display in iOS 4-7.
+ */
+
+audio:not([controls]) {
+  display: none;
+  height: 0;
+}
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+
+progress {
+  vertical-align: baseline;
+}
+
+/**
+ * Add the correct display in IE 10-.
+ * 1. Add the correct display in IE.
+ */
+
+template, /* 1 */
+[hidden] {
+  display: none;
+}
+
+/* Links
+   ========================================================================== */
+
+/**
+ * 1. Remove the gray background on active links in IE 10.
+ * 2. Remove gaps in links underline in iOS 8+ and Safari 8+.
+ */
+
+a {
+  background-color: transparent; /* 1 */
+  -webkit-text-decoration-skip: objects; /* 2 */
+}
+
+/**
+ * Remove the outline on focused links when they are also active or hovered
+ * in all browsers (opinionated).
+ */
+
+a:active,
+a:hover {
+  outline-width: 0;
+}
+
+/* Text-level semantics
+   ========================================================================== */
+
+/**
+ * 1. Remove the bottom border in Firefox 39-.
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+
+abbr[title] {
+  border-bottom: none; /* 1 */
+  text-decoration: underline; /* 2 */
+  text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Prevent the duplicate application of `bolder` by the next rule in Safari 6.
+ */
+
+b,
+strong {
+  font-weight: inherit;
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+ * Add the correct font style in Android 4.3-.
+ */
+
+dfn {
+  font-style: italic;
+}
+
+/**
+ * Correct the font size and margin on `h1` elements within `section` and
+ * `article` contexts in Chrome, Firefox, and Safari.
+ */
+
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/**
+ * Add the correct background and color in IE 9-.
+ */
+
+mark {
+  background-color: #ff0;
+  color: #000;
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+
+small {
+  font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Embedded content
+   ========================================================================== */
+
+/**
+ * Remove the border on images inside links in IE 10-.
+ */
+
+img {
+  border-style: none;
+}
+
+/**
+ * Hide the overflow in IE.
+ */
+
+svg:not(:root) {
+  overflow: hidden;
+}
+
+/* Grouping content
+   ========================================================================== */
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+
+code,
+kbd,
+pre,
+samp {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/**
+ * Add the correct margin in IE 8.
+ */
+
+figure {
+  margin: 1em 40px;
+}
+
+/**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+
+hr {
+  box-sizing: content-box; /* 1 */
+  height: 0; /* 1 */
+  overflow: visible; /* 2 */
+}
+
+/* Forms
+   ========================================================================== */
+
+/**
+ * 1. Change font properties to `inherit` in all browsers (opinionated).
+ * 2. Remove the margin in Firefox and Safari.
+ */
+
+button,
+input,
+select,
+textarea {
+  font: inherit; /* 1 */
+  margin: 0; /* 2 */
+}
+
+/**
+ * Restore the font weight unset by the previous rule.
+ */
+
+optgroup {
+  font-weight: bold;
+}
+
+/**
+ * Show the overflow in IE.
+ * 1. Show the overflow in Edge.
+ */
+
+button,
+input { /* 1 */
+  overflow: visible;
+}
+
+/**
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * 1. Remove the inheritance of text transform in Firefox.
+ */
+
+button,
+select { /* 1 */
+  text-transform: none;
+}
+
+/**
+ * 1. Prevent a WebKit bug where (2) destroys native `audio` and `video`
+ *    controls in Android 4.
+ * 2. Correct the inability to style clickable types in iOS and Safari.
+ */
+
+button,
+html [type="button"], /* 1 */
+[type="reset"],
+[type="submit"] {
+  -webkit-appearance: button; /* 2 */
+}
+
+/**
+ * Remove the inner border and padding in Firefox.
+ */
+
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/**
+ * Restore the focus styles unset by the previous rule.
+ */
+
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+/**
+ * Change the border, margin, and padding in all browsers (opinionated).
+ */
+
+fieldset {
+  border: 1px solid #c0c0c0;
+  margin: 0 2px;
+  padding: 0.35em 0.625em 0.75em;
+}
+
+/**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *    `fieldset` elements in all browsers.
+ */
+
+legend {
+  box-sizing: border-box; /* 1 */
+  color: inherit; /* 2 */
+  display: table; /* 1 */
+  max-width: 100%; /* 1 */
+  padding: 0; /* 3 */
+  white-space: normal; /* 1 */
+}
+
+/**
+ * Remove the default vertical scrollbar in IE.
+ */
+
+textarea {
+  overflow: auto;
+}
+
+/**
+ * 1. Add the correct box sizing in IE 10-.
+ * 2. Remove the padding in IE 10-.
+ */
+
+[type="checkbox"],
+[type="radio"] {
+  box-sizing: border-box; /* 1 */
+  padding: 0; /* 2 */
+}
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+
+[type="search"] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/**
+ * Remove the inner padding and cancel buttons in Chrome and Safari on OS X.
+ */
+
+[type="search"]::-webkit-search-cancel-button,
+[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+ * Correct the text style of placeholders in Chrome, Edge, and Safari.
+ */
+
+::-webkit-input-placeholder {
+  color: inherit;
+  opacity: 0.54;
+}
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+</style>
+  <style>
+
+#title {
+  max-width: 70%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+#title p {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #333;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+#title h4 {
+  font-size: 14px;
+  margin-top: -3%;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #333;
+  font-weight: 200;
+}
+
+
+.label {
+  font-size: 10px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  fill: #1e2430;
+}
+
+.axis path,
+
+.axis line {
+  stroke: #1e2430;
+  shape-rendering: crispEdges;
+}
+
+.axis text {
+  font-family: "Avenir", sans-serif;
+  fill: #1e2430;
+  font-size: 11px;
+
+}
+
+.containermenu {
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+  height: auto;
+  background-color: none;
+  margin-right: 3%;
+  margin-bottom: -4%;
+}
+
+.circle {
+  cursor: pointer;
+}
+.container {
+  max-width: 70%;
+  margin: 0 auto;
+  margin-right: auto;
+  margin-left: auto;
+  background-color: none;
+}
+
+.container2 {
+  width: 100%;
+  height: 48px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 2%
+}
+
+.container2 p {
+  float: left;
+  cursor: pointer;
+  margin-left: 2%;
+  font-size: 17px;
+  font-family: "Menlo","Liberation Mono","Courier New",monospace;
+  color: #b5b5b5;
+  text-decoration: underline;
+}
+
+.container2 p:hover{
+  color: #343a40;
+}
+
+
+.tooltip {
+  width: 150px;
+  height: auto;
+  background-color: white;
+  border-style: solid;
+  border-width: 2px;
+  border-color: #f2f2f2;
+  position: absolute;
+}
+
+.tooltip p {
+  font-size: 12px;
+  font-family: "Menlo","Liberation Mono","Courier New";
+  color: #343a40;
+  margin-left: 2%;
+}
+
+.legend {
+  margin-left: 2%;
+  display: flex;
+  flex-direction: row;
+  height: 38px;
+}
+
+#square1 {
+  background-color: #E6C985;
+}
+
+#square2 {
+  background-color: #DB9158;
+}
+
+#square3 {
+  background-color: #C45B46;
+}
+
+#square4 {
+  background-color: #4D172D;
+}
+
+.plegend {
+  width: 20%;
+  height: auto;
+  background-color: white;
+  display: flex;
+  flex-direction: row;
+  margin-right: 3%;
+}
+
+.plegend p {
+    font-size: 13px;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    margin-top: 2%;
+    float: left;
+    color: #343a40;
+}
+
+.square {
+  width: 15px;
+  height: 15px;
+  margin-right: 2%;
+}
+
+#source {
+  margin-top: 3%;
+  max-width: 65%;
+  /*margin: 0 auto;*/
+  margin-right: auto;
+  margin-left: auto;
+}
+
+
+#source p {
+  font-size: 12px;
+  color: #000333;
+}
+
+
+@media (max-width: 1300px) and (min-width: 992px) {
+    .container {
+        max-width: 50%;
+    }
+
+  }
+
+@media (max-width: 770px) and (min-width: 680px) {
+    .container {
+        max-width: 75%;
+    }
+
+    #title {
+      max-width: 80%;
+    }
+
+    #source {
+      max-width: 80%;
+    }
+
+  }
+
+  @media (max-width: 680px) and (min-width: 600px) {
+      .container {
+          max-width: 80%;
+      }
+
+      .plegend p {
+        font-size: 10px;
+      }
+
+      #title {
+        max-width: 90%;
+      }
+
+      #source {
+        max-width: 90%;
+      }
+
+    }
+
+  @media (max-width: 600px) {
+
+    .container {
+        max-width: 90%;
+    }
+
+
+    .container2 {
+      margin-bottom: 1%;
+      height: 36px;
+    }
+
+    .container2 p {
+      font-size: 13px;
+    }
+
+    .legend {
+      height: 24px;
+    }
+
+    .plegend {
+      width: 23%;
+    }
+
+    .plegend p {
+      font-size: 9px;
+    }
+
+    .tooltip p {
+      font-size: 9px;
+      margin-left: 1%;
+    }
+
+    .tooltip {
+      width: 100px;
+    }
+
+    #title {
+      max-width: 90%;
+    }
+
+    #source {
+      max-width: 90%;
+    }
+
+  }
+.container2 button{font:inherit;font-family:Menlo,monospace;color:#4d4d4d;background:transparent;border:0;text-decoration:underline;cursor:pointer;padding:4px}
+.container2 button[aria-pressed="true"]{color:#4d172d;font-weight:bold}
+.container2 button:focus-visible,.circle:focus-visible{outline:2px solid #ae622a}
+.tooltip{box-sizing:border-box;width:168px;padding:6px;font:12px Menlo,monospace}
+@media(max-width:600px){.container2{height:auto;flex-wrap:wrap;margin-bottom:12px}.containermenu{margin-bottom:0}}
+
+</style>
+  <style>
+/* styles.css
+   Project:
+   Author:
+   Date:
+
+   Helpful links:
+   	Web colors:
+   		https://en.wikipedia.org/wiki/Web_colors#X11_color_names
+	Color picker tool:
+		https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Colors/Color_picker_tool
+		http://colorpicker.com
+
+*/
+/*.container {
+  width: 600px;
+  height: 300px;
+  background-color: #fffdd1;
+  padding: 50px 0px 10px 50px;
+  margin-left: 20%;
+}*/
+
+</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>.archive-nav{font: 14px system-ui,sans-serif;text-align:center;padding:14px 8px}.archive-nav a{color:#2c4057}.archive-nav a:focus-visible{outline:2px solid #ae622a}</style>
+</head>
+
+<body>
+  <nav class="archive-nav" aria-label="Project views"><a href="./">Project overview</a> · <a href="map.html">Country maps</a> · <a href="comparison.html">HDI comparison</a></nav>
+
+<div id="title"><p>Drug Consumption vs Human Development Index</p><br>
+<h4>Share of population (%) | 2016</h4></div>
+
+<div class="container">
+
+  <div class="containermenu">
+
+    <div class="container2">
+      <button type="button" id="tot" aria-pressed="true">Total</button>
+      <button type="button" id="opioid" aria-pressed="false">Opioid</button>
+      <button type="button" id="canna" aria-pressed="false">Cannabis</button>
+      <button type="button" id="coc" aria-pressed="false">Cocaine</button>
+      <button type="button" id="amphe" aria-pressed="false">Amphetamine</button>
+    </div>
+
+      <div class="legend">
+
+        <div class="plegend">
+          <div class="square" id="square1">
+          </div>
+          <p>Low HDI</p>
+        </div>
+
+        <div class="plegend">
+          <div class="square" id="square2">
+          </div>
+            <p>Medium HDI</p>
+        </div>
+
+      <div class="plegend">
+        <div class="square" id="square3">
+        </div>
+        <p>High HDI</p>
+      </div>
+
+      <div class="plegend">
+        <div class="square" id="square4">
+        </div>
+        <p>Very high HDI</p>
+      </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+   <div id="source">
+      <p>Sources: <a href="https://ghdx.healthdata.org/gbd-2016">IHME Global Burden of Disease 2016</a> and the <a href="https://hdr.undp.org/content/human-development-report-2016">UNDP Human Development Report 2016</a> (<a href="https://creativecommons.org/licenses/by/3.0/igo/">CC BY 3.0 IGO</a>)</p>
+      <p>This archived chart uses the 2016 values recorded in the original prototype. It is not a current estimate and does not establish causation.</p>
+      <p>***Human development index ranges are based on the HDI report published in 2016. The report fixed a range of values "which are derived from the quartiles of distributions of the component indicators."</p>
+    </div>
+
+  
+
+
+
+
+<!-- JAVASCRIPT -->
+	<script src="d3.js"></script>
+	<script>
+const series = {
+  tot: {field: 'tot', max: .02, rows: [
+                {loc: "Algeria", tot: 0.0093, hdi: 0.753},
+                {loc: "Bahrain", tot: 0.0117, hdi: 0.846},
+                {loc: "Egypt", tot :0.0087, hdi: 0.694},
+                {loc: "Iraq", tot: 0.0135, hdi: 0.672},
+                {loc:"Jordan",	tot:0.0098,	hdi:0.735},
+                {loc:"Kuwait", tot:0.0114,	hdi:0.804},
+                {loc:"Lebanon",	tot:0.0101,	hdi:0.753},
+                {loc:"Libya",	tot:0.0100,	hdi:0.693},
+                {loc:"Mauritania", tot:0.0043, hdi:0.516},
+                {loc:"Morocco",	tot:0.0090,	hdi:0.662},
+                {loc:"Oman",	tot:0.0121,	hdi:0.822},
+                {loc:"Palestine",	tot:0.0090,	hdi:0.689},
+                {loc:"Qatar",	tot:0.0142,	hdi:0.855},
+                {loc:"Saudi Arabia",	tot:0.0094,	hdi:0.854},
+                {loc:"Sudan",	tot:0.0077,	hdi:0.499},
+                {loc:"Syria",	tot:0.0084,	hdi:0.536},
+                {loc:"Tunisia",	tot:0.0095,	hdi:0.732},
+                {loc:"United Arab Emirates",	tot:0.0143,	hdi:0.862},
+                {loc:"Yemen",	tot:0.0076,	hdi:0.462},
+                ]},
+  opioid: {field: 'op', max: .012, rows: [
+                  {loc:"Algeria",op:0.0068,hdi:0.753},
+                  {loc:"Bahrain",op:0.0086,hdi:0.846},
+                  {loc:"Egypt",op:0.0062,hdi:0.694},
+                  {loc:"Iraq",op:0.0112,hdi:0.672},
+                  {loc:"Jordan",op:0.0074,hdi:0.735},
+                  {loc:"Kuwait",op:0.0083,hdi:0.804},
+                  {loc:"Lebanon",op:0.0073,hdi:0.753},
+                  {loc:"Libya",op:0.0074,hdi:0.693},
+                  {loc:"Mauritania", op:0.0025, hdi:0.516},
+                  {loc:"Morocco",op:0.0065,hdi:0.662},
+                  {loc:"Oman",op:0.0088,hdi:0.822},
+                  {loc:"Palestine",op:0.0067,hdi:0.689},
+                  {loc:"Qatar",op:0.0104,hdi:0.855},
+                  {loc:"Saudi Arabia",op:0.0068,hdi:0.854},
+                  {loc:"Sudan",op:0.0053,hdi:0.499},
+                  {loc:"Syria",op:0.0059,hdi:0.536},
+                  {loc:"Tunisia",op:0.0070,hdi:0.732},
+                  {loc:"United Arab Emirates",op:0.0110,hdi:0.862},
+                  {loc:"Yemen",op:0.0053,hdi:0.462},
+                ]},
+  canna: {field: 'can', max: .003, rows: [
+{loc:"Algeria",can:0.0017,hdi:0.753},
+{loc:"Bahrain",can:0.0021,hdi:0.846},
+{loc:"Egypt",can:0.0016,hdi:0.694},
+{loc:"Iraq",can:0.0015,hdi:0.672},
+{loc:"Jordan",can:0.0017,hdi:0.735},
+{loc:"Kuwait",can:0.0019,hdi:0.804},
+{loc:"Lebanon",can:0.0019,hdi:0.753},
+{loc:"Libya",can:0.0017,hdi:0.693},
+{loc:"Mauritania", can:0.0014, hdi:0.516},
+{loc:"Morocco",can:0.0017,hdi:0.662},
+{loc:"Oman",can:0.0022,hdi:0.822},
+{loc:"Palestine",can:0.0016,hdi:0.689},
+{loc:"Qatar",can:0.0026,hdi:0.855},
+{loc:"Saudi Arabia",can:0.0018,hdi:0.854},
+{loc:"Sudan",can:0.0016,hdi:0.499},
+{loc:"Syria",can:0.0017,hdi:0.536},
+{loc:"Tunisia",can:0.0016,hdi:0.732},
+{loc:"United Arab Emirates",can:0.0022,hdi:0.862},
+{loc:"Yemen",can:0.0017,hdi:0.462}
+]},
+  coc: {field: 'coc', max: .001, rows: [
+      {loc:"Algeria",	coc:0.00040,	hdi:0.753},
+      {loc:"Bahrain",	coc:0.00050,	hdi:0.846},
+      {loc:"Egypt",	coc:0.00040,	hdi:0.694},
+      {loc:"Iraq",	coc:0.00040,	hdi:0.672},
+      {loc:"Jordan",	coc:0.00040,	hdi:0.735},
+      {loc:"Kuwait",	coc:0.00050,	hdi:0.804},
+      {loc:"Lebanon",	coc:0.00050,	hdi:0.753},
+      {loc:"Libya",	coc:0.00040,	hdi:0.693},
+      {loc:"Mauritania", coc:0.0001, hdi:0.516},
+      {loc:"Morocco",	coc:0.00040,	hdi:0.662},
+      {loc:"Oman",	coc:0.00050,	hdi:0.822},
+      {loc:"Palestine",	coc:0.00040,	hdi:0.689},
+      {loc:"Qatar",	coc:0.00060,	hdi:0.855},
+      {loc:"Saudi Arabia",	coc:0.00040,	hdi:0.854},
+      {loc:"Sudan",	coc:0.00040,	hdi:0.499},
+      {loc:"Syria",	coc:0.00040,	hdi:0.536},
+      {loc:"Tunisia",	coc:0.00040,	hdi:0.732},
+      {loc:"United Arab Emirates",	coc:0.00060,	hdi:0.862},
+      {loc:"Yemen",	coc:0.00040,	hdi:0.462}
+      ]},
+  amphe: {field: 'am', max: .0002, rows: [
+        {loc:"Algeria", am:0.0001, hdi:0.753},
+          {loc:"Bahrain", am:0.0001, hdi:0.846},
+          {loc:"Egypt", am:0.0001, hdi:0.694},
+          {loc:"Iraq", am:0.0001, hdi:0.672},
+          {loc:"Jordan", am:0.0001, hdi:0.735},
+          {loc:"Kuwait", am:0.0001, hdi:0.804},
+          {loc:"Lebanon",am:0.0001,hdi:0.753},
+          {loc:"Libya", am:0.0001, hdi:0.693},
+          {loc:"Mauritania", am:0.0001, hdi:0.516},
+          {loc:"Morocco", am:0.0001, hdi:0.662},
+          {loc:"Oman", am:0.0001, hdi:0.822},
+          {loc:"Palestine", am:0.0001, hdi:0.689},
+          {loc:"Qatar", am:0.0001, hdi:0.855},
+          {loc:"Saudi Arabia", am:0.0001, hdi:0.854},
+          {loc:"Sudan", am:0.0001, hdi:0.499},
+          {loc:"Syria", am:0.0001, hdi:0.536},
+          {loc:"Tunisia", am:0.0001, hdi:0.732},
+          {loc:"United Arab Emirates", am:0.0001, hdi:0.862},
+          {loc:"Yemen", am:0.0001, hdi:0.462}
+        ]}
+};
+
+const margin = { top: 30, right: 20, bottom: 42, left: 50 };
+const height = 378;
+const plot = d3.select('.container');
+const format = d3.format('.2%');
+const x = d3.scaleLinear();
+const y = d3.scaleLinear().domain([0, 1]).range([height, 0]);
+const svg = plot.append('svg').attr('height', height + margin.top + margin.bottom)
+  .attr('role', 'group').attr('aria-label', 'Drug use and Human Development Index scatterplot');
+const g = svg.append('g').attr('transform', 'translate(' + margin.left + ',' + margin.top + ')');
+const xAxis = g.append('g').attr('transform', 'translate(0,' + height + ')');
+const xLabel = g.append('text').attr('class', 'label').attr('y', height + 34)
+  .attr('text-anchor', 'middle').text('Share of population (%)');
+g.append('g').call(d3.axisLeft(y));
+g.append('text').attr('class', 'label').attr('transform', 'rotate(-90)')
+  .attr('x', -height / 2).attr('y', -34).attr('text-anchor', 'middle').text('Human Development Index');
+const tooltip = d3.select('body').append('div').attr('class', 'tooltip')
+  .attr('aria-hidden', 'true').style('pointer-events', 'none').style('opacity', 0);
+
+let active = 'tot';
+function color(hdi) {
+  return hdi < .55 ? '#E6C985' : hdi < .70 ? '#DB9158' : hdi < .80 ? '#C45B46' : '#4D172D';
+}
+function detail(row) {
+  return row.loc + ' · ' + format(row[series[active].field]) + ' · HDI ' + row.hdi.toFixed(3);
+}
+function show(row) {
+  const box = this.getBoundingClientRect();
+  const x = d3.event.clientX || box.right;
+  const y = d3.event.clientY || box.top;
+  tooltip.text(detail(row)).style('opacity', .96)
+    .style('left', (window.scrollX + Math.max(4, Math.min(x + 12, window.innerWidth - 174))) + 'px')
+    .style('top', (window.scrollY + y + 12) + 'px');
+}
+function hide() { tooltip.style('opacity', 0); }
+function draw() {
+  const { field, max, rows } = series[active];
+  const outerWidth = Math.floor(plot.node().getBoundingClientRect().width);
+  const width = Math.max(1, outerWidth - margin.left - margin.right);
+  svg.attr('width', outerWidth);
+  x.domain([0, max]).range([0, width]);
+  xAxis.call(d3.axisBottom(x).ticks(width < 430 ? 4 : 5).tickFormat(format));
+  xLabel.attr('x', width / 2);
+  const points = g.selectAll('circle').data(rows, row => row.loc);
+  points.exit().remove();
+  points.enter().append('circle').attr('class', 'circle').attr('tabindex', 0)
+    .merge(points).attr('cx', row => x(row[field])).attr('cy', row => y(row.hdi))
+    .attr('r', width < 430 ? 7 : 9).attr('fill', row => color(row.hdi)).attr('opacity', .8)
+    .attr('aria-label', detail)
+    .on('mouseenter', show).on('focus', show).on('click', show)
+    .on('mouseleave', hide).on('blur', hide);
+}
+d3.selectAll('.container2 button').on('click', function () {
+  active = this.id;
+  d3.selectAll('.container2 button').attr('aria-pressed', function () { return this.id === active; });
+  hide();
+  draw();
+});
+window.addEventListener('resize', draw);
+draw();
+
+</script>
+  </body>
+</html>
